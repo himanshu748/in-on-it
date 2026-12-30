@@ -1,0 +1,50 @@
+[
+  {
+    "id": "dino",
+    "label": "a green dinosaur in a red bow tie",
+    "subjects": [
+      "dinosaur"
+    ],
+    "details": "a small green dinosaur with a bright red bow tie and yellow spikes"
+  },
+  {
+    "id": "cup",
+    "label": "an upside-down blue mug with a star",
+    "subjects": [
+      "mug"
+    ],
+    "details": "an upside-down blue mug with a yellow star on the side"
+  },
+  {
+    "id": "orbit",
+    "label": "two little astronauts",
+    "subjects": [
+      "astronaut"
+    ],
+    "details": "two little astronauts in white spacesuits with shiny gold visors"
+  },
+  {
+    "id": "bear",
+    "label": "a brown teddy bear",
+    "subjects": [
+      "teddy bear"
+    ],
+    "details": "a little brown teddy bear with round ears"
+  },
+  {
+    "id": "frog",
+    "label": "a little green frog",
+    "subjects": [
+      "frog"
+    ],
+    "details": "a green frog with pink cheeks and a wide smile"
+  },
+  {
+    "id": "book",
+    "label": "a yellow book",
+    "subjects": [
+      "book"
+    ],
+    "details": "a yellow book lying flat"
+  }
+]

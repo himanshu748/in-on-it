@@ -1,0 +1,55 @@
+[
+  {
+    "id": "promise",
+    "age": "12 years ago",
+    "clues": [
+      "Pickles"
+    ],
+    "cues": [
+      "dinosaur",
+      "married",
+      "best man"
+    ],
+    "text": "She named that green dinosaur Pickles. Says if she ever gets married, he’s gonna be her best man.",
+    "duration": 6.67
+  },
+  {
+    "id": "bird",
+    "age": "8 years ago",
+    "clues": [
+      "Pickles"
+    ],
+    "cues": [
+      "parakeet",
+      "cake"
+    ],
+    "text": "Pickles, the neighbor’s parakeet, sat on my shoulder the whole time we cut the cake.",
+    "duration": 5.94
+  },
+  {
+    "id": "returned",
+    "age": "6 years ago",
+    "clues": [],
+    "cues": [
+      "dinosaur",
+      "bow tie",
+      "store"
+    ],
+    "text": "We took the little green dinosaur back to the store. The bow tie fell right off.",
+    "duration": 5.59
+  },
+  {
+    "id": "star",
+    "age": "3 years ago",
+    "clues": [
+      "Lucky Star"
+    ],
+    "cues": [
+      "blue mug",
+      "upside down",
+      "birthday"
+    ],
+    "text": "She calls that blue mug her lucky star. Insists it goes upside down on every birthday cake.",
+    "duration": 6.99
+  }
+]
