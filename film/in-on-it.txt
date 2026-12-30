@@ -1,0 +1,41 @@
+IN ON IT
+Let the laugh land.
+
+A fictional family scene with synthetic voices. App screens and the described clips come from the working prototype. The timing and permission graphics summarize private test runs. No message was sent.
+
+[00:00] Maya · Hey Dad, look who made it to the wedding!
+[00:03] [Laughter and applause]
+[00:04] Maya · Told you I’d do it.
+[00:06] Maya’s dad is blind.
+[00:08] He heard every word.
+[00:10] So what made them laugh?
+[00:12] He gave In On It one job.
+[00:16] Watch my Box folder, and tell me what I missed.
+[00:19] His private Fly Sprite checks the picture.
+[00:22] Deepgram times the voices so nobody gets talked over.
+[00:26] Maya · Hey Dad, look who made it to the wedding!
+[00:29] In On It · On the wedding cake,
+[00:30] In On It · a green dinosaur in a red bow tie.
+[00:32] [Laughter and applause]
+[00:34] Maya · Told you I’d do it.
+[00:36] Dad · Wait. Was that Pickles?
+[00:39] In On It · I found a note you made twelve years ago
+[00:41] In On It · about Pickles and a wedding. Play it?
+[00:43] Dad · Yeah. Play it.
+[00:45] Dad, twelve years earlier · She named that green dinosaur Pickles.
+[00:48] Dad, twelve years earlier · Says if she ever gets married,
+[00:50] Dad, twelve years earlier · he’s gonna be her best man.
+[00:52] Pinecone found two Pickles.
+[00:55] Only one recording mentions the wedding.
+[00:58] Change just the picture.
+[01:00] Same voices. Same laugh.
+[01:02] In On It · On the wedding cake, two little astronauts.
+[01:05] [The same laughter and applause]
+[01:07] This time, no story about Pickles.
+[01:10] WorkOS checks again at play time.
+[01:14] Take away the note, and the video still plays.
+[01:18] The reply? That’s all Dad.
+[01:21] Dad · So, did the best man give a speech?
+[01:24] [Dad chuckles]
+[01:25] In On It.
+[01:26] Let the laugh land.
