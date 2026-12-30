@@ -1,0 +1,37 @@
+{
+  "id": "cup",
+  "description": "On the birthday cake, an upside-down blue mug with a star.",
+  "proof": {
+    "platform": "Fly Sprite",
+    "read": "Box",
+    "detected": 11,
+    "samples": 13,
+    "photo": "Pinecone + CLIP",
+    "recognition": "Nova-3",
+    "reviewed": true,
+    "score": 0.8706,
+    "gap": 0.2126,
+    "photoScore": 0.8706,
+    "first": 1.25,
+    "narration": "Aura-2",
+    "ms": 16600,
+    "completed": "2026-12-30T09:54:13.604Z"
+  },
+  "source": "0e84af897ac07a2698a327a8a688c356c6e58ac72471b94964255d00ecf8e23c",
+  "search": {
+    "via": "Pinecone",
+    "ranking": [
+      {
+        "id": "star",
+        "score": 0.86934
+      }
+    ]
+  },
+  "decision": "offer",
+  "box": {
+    "verified": true,
+    "change": "created",
+    "revision": 1
+  },
+  "render": "fd25587221b1d988d449fe03bc6f5f62b183631c7d1e256322f1252a552b875a"
+}
