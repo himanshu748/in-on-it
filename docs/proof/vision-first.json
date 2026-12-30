@@ -1,0 +1,92 @@
+[
+  {
+    "film": "dino",
+    "case": "as filmed",
+    "expected": "dino",
+    "result": "dino",
+    "passing": true,
+    "votes": 10,
+    "bestScore": 0.8764,
+    "frames": 13
+  },
+  {
+    "film": "dino",
+    "case": "label withheld",
+    "expected": null,
+    "result": "frog",
+    "passing": false,
+    "votes": 8,
+    "bestScore": 0.8354,
+    "frames": 13
+  },
+  {
+    "film": "dino",
+    "case": "blurred",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.7238,
+    "frames": 13
+  },
+  {
+    "film": "cup",
+    "case": "as filmed",
+    "expected": "cup",
+    "result": "cup",
+    "passing": true,
+    "votes": 11,
+    "bestScore": 0.8536,
+    "frames": 13
+  },
+  {
+    "film": "cup",
+    "case": "label withheld",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.7012,
+    "frames": 13
+  },
+  {
+    "film": "cup",
+    "case": "blurred",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.747,
+    "frames": 13
+  },
+  {
+    "film": "orbit",
+    "case": "as filmed",
+    "expected": "orbit",
+    "result": "orbit",
+    "passing": true,
+    "votes": 9,
+    "bestScore": 0.8972,
+    "frames": 13
+  },
+  {
+    "film": "orbit",
+    "case": "label withheld",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.7109,
+    "frames": 13
+  },
+  {
+    "film": "orbit",
+    "case": "blurred",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.7153,
+    "frames": 13
+  }
+]

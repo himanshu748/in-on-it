@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "source": "abe91763c749620a7d7b0ba7f564cfa1674c68497a63922eecffad50e0388f1e",
+  "sourceDuration": 10,
+  "received": "2026-12-30T10:27:45.050Z",
+  "detected": "2026-12-30T10:28:28.761Z",
+  "elapsed": 45354,
+  "status": "ready",
+  "title": "New arrival abe917",
+  "description": "A brown teddy bear sits on a chair.",
+  "suggestion": "A cartoon bear sitting on a blue chair.",
+  "matches": 17,
+  "samples": 20,
+  "processingMs": 37096,
+  "from": "Box",
+  "platform": "Fly Sprite",
+  "transcript": "Dad, somebody stolen your chair again. And he's not moving for anybody.",
+  "recognition": "Nova-3",
+  "mode": "during",
+  "pause": {
+    "at": 3.417,
+    "quiet": [
+      3.08,
+      6.32
+    ],
+    "wordEnd": 3.36,
+    "rule": "quiet after speech"
+  },
+  "engine": "Aura-2",
+  "renderSeconds": 12.917,
+  "added": 2.917,
+  "placement": "extended",
+  "verified": true,
+  "scriptVerified": true,
+  "originalUnchanged": true,
+  "outputVersion": 1,
+  "search": "none",
+  "passed": true
+}

@@ -1,0 +1,135 @@
+{
+  "sampleRate": 16000,
+  "sameWeddingAudio": true,
+  "films": [
+    {
+      "id": "dino",
+      "sourceSeconds": 6.55,
+      "pcmHash": "e1089cdf2ca412988eab8fc09aa9c6b68f17163869407bc9c23755000a58dccd",
+      "edits": {
+        "during": {
+          "at": 2.875,
+          "spokenWindow": 3.875,
+          "addedSeconds": 3.875,
+          "addedFrames": 93,
+          "sourcePartsCorrelation": [
+            0.999949,
+            0.997725
+          ],
+          "frameMeanAbsDifference": 0.216,
+          "overlappingSubtitleCues": 0,
+          "passed": true
+        },
+        "after": {
+          "at": 6.55,
+          "spokenWindow": 3.875,
+          "addedSeconds": 3.875,
+          "addedFrames": 93,
+          "sourcePartsCorrelation": [
+            0.999689
+          ],
+          "frameMeanAbsDifference": 0.24,
+          "overlappingSubtitleCues": 0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "cup",
+      "sourceSeconds": 6.55,
+      "pcmHash": "cf34c0c705fd96dcd3d9bd397740c463a6192a7d30a354d8260d5f0cccef5aa1",
+      "edits": {
+        "during": {
+          "at": 2.75,
+          "spokenWindow": 3.417,
+          "addedSeconds": 3.417,
+          "addedFrames": 82,
+          "sourcePartsCorrelation": [
+            0.999832,
+            0.990165
+          ],
+          "frameMeanAbsDifference": 0.283,
+          "overlappingSubtitleCues": 0,
+          "passed": true
+        },
+        "after": {
+          "at": 6.55,
+          "spokenWindow": 3.417,
+          "addedSeconds": 3.417,
+          "addedFrames": 82,
+          "sourcePartsCorrelation": [
+            0.999724
+          ],
+          "frameMeanAbsDifference": 0.202,
+          "overlappingSubtitleCues": 0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "bear",
+      "sourceSeconds": 10,
+      "pcmHash": "addff9237c85b2998a87c14427da8de4c0b2dd56c4eaef91c82e3ef52ac19e0b",
+      "edits": {
+        "during": {
+          "at": 3.417,
+          "spokenWindow": 2.72,
+          "addedSeconds": 0,
+          "addedFrames": 0,
+          "sourcePartsCorrelation": [
+            0.99973,
+            0.99982
+          ],
+          "frameMeanAbsDifference": 38.928,
+          "overlappingSubtitleCues": 0,
+          "passed": true
+        },
+        "after": {
+          "at": 10,
+          "spokenWindow": 2.917,
+          "addedSeconds": 2.917,
+          "addedFrames": 70,
+          "sourcePartsCorrelation": [
+            0.999779
+          ],
+          "frameMeanAbsDifference": 0.151,
+          "overlappingSubtitleCues": 0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "orbit",
+      "sourceSeconds": 6.55,
+      "pcmHash": "e1089cdf2ca412988eab8fc09aa9c6b68f17163869407bc9c23755000a58dccd",
+      "edits": {
+        "during": {
+          "at": 2.875,
+          "spokenWindow": 3.125,
+          "addedSeconds": 3.125,
+          "addedFrames": 75,
+          "sourcePartsCorrelation": [
+            0.999949,
+            0.997984
+          ],
+          "frameMeanAbsDifference": 0.199,
+          "overlappingSubtitleCues": 0,
+          "passed": true
+        },
+        "after": {
+          "at": 6.55,
+          "spokenWindow": 3.125,
+          "addedSeconds": 3.125,
+          "addedFrames": 75,
+          "sourcePartsCorrelation": [
+            0.999689
+          ],
+          "frameMeanAbsDifference": 0.188,
+          "overlappingSubtitleCues": 0,
+          "passed": true
+        }
+      }
+    }
+  ],
+  "passed": true
+}

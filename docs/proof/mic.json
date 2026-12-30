@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-30T11:58:38.754Z",
+  "device": "Synthetic WAV in Chrome",
+  "path": "Private Sprite proxy",
+  "status": 200,
+  "recognized": "Wait. Was that Pickles?",
+  "offer": "I found a note you made twelve years ago about Pickles and a wedding. Play it?",
+  "stopped": true,
+  "waitedForConsent": true,
+  "notePlayed": true,
+  "noteInterrupted": true,
+  "passed": true
+}

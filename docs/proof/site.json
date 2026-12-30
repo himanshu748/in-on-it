@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-30T12:07:10.229Z",
+  "engine": "chrome",
+  "htmlBytes": 343374,
+  "uniqueAssets": 51,
+  "openingAudioBytes": 161538,
+  "openingMatches": true,
+  "flags": [],
+  "tested": [
+    "Mobile opening",
+    "Described wedding",
+    "Offer",
+    "Requested note",
+    "Comparison"
+  ],
+  "external": [],
+  "beforeListen": [],
+  "onlyOriginalAudioBeforeReveal": true,
+  "waitedForConsent": true,
+  "unrelatedClipsNotRequested": true,
+  "noScriptLinks": 4,
+  "passed": true
+}

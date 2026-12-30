@@ -1,0 +1,32 @@
+{
+  "started": "2026-12-30T11:34:14.737Z",
+  "platform": "Loopback",
+  "tests": {
+    "browserRedirectMatches": true,
+    "replacementAllowed": false,
+    "twoSignedIn": true,
+    "sharedFilm": [
+      206,
+      206
+    ],
+    "listenerSearch": "offer",
+    "guestSearch": "none",
+    "directOffer": [
+      "offer",
+      "none"
+    ],
+    "permittedRange": 206,
+    "guestWithSameLink": 404,
+    "revokedUnplayed": 404,
+    "revokedOldLink": 404,
+    "revokedTranscript": 404,
+    "revokedQuery": "none",
+    "revokedPhrase": "none",
+    "revokedPhraseAudio": 404,
+    "filmAfterRevocation": 206
+  },
+  "revocationWaitMs": 10784,
+  "passed": true,
+  "stagingCleaned": true,
+  "finished": "2026-12-30T11:35:11.250Z"
+}

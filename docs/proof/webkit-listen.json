@@ -1,0 +1,28 @@
+{
+  "engine": "webkit",
+  "at": "2026-12-30T12:08:56.170Z",
+  "edition": "standalone",
+  "flags": [],
+  "tested": [
+    "intro-1440",
+    "intro-1280",
+    "intro-390",
+    "intro-320",
+    "intro-820",
+    "read",
+    "prompt-settings",
+    "paused",
+    "finished",
+    "revealed",
+    "reply",
+    "other-ending",
+    "comparison"
+  ],
+  "external": [],
+  "storageBlocked": true,
+  "screenReaderTreeSpoilerFree": true,
+  "noSpokenPrompt": true,
+  "respectsMovedFocus": true,
+  "comparedWithKeyboard": true,
+  "passed": true
+}

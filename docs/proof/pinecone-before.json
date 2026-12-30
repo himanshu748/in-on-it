@@ -1,0 +1,246 @@
+{
+  "started": "2026-12-30T10:17:06.649Z",
+  "transport": "Pinecone via Sprites connector",
+  "scenes": 20,
+  "documents": 60,
+  "rows": [
+    {
+      "key": "dino",
+      "firstPlain": "dino-1",
+      "firstConstrained": "dino-2",
+      "unfilteredHit": false,
+      "filteredHit": false,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "dino-0",
+      "missing": "none"
+    },
+    {
+      "key": "bus",
+      "firstPlain": "bus-1",
+      "firstConstrained": "bus-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "none",
+      "missing": "none"
+    },
+    {
+      "key": "teacup",
+      "firstPlain": "teacup-1",
+      "firstConstrained": "teacup-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "none",
+      "missing": "none"
+    },
+    {
+      "key": "train",
+      "firstPlain": "train-1",
+      "firstConstrained": "train-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "none",
+      "missing": "none"
+    },
+    {
+      "key": "bicycle",
+      "firstPlain": "bicycle-1",
+      "firstConstrained": "bicycle-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "bicycle-0",
+      "missing": "none"
+    },
+    {
+      "key": "shoes",
+      "firstPlain": "shoes-1",
+      "firstConstrained": "shoes-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "none",
+      "missing": "none"
+    },
+    {
+      "key": "mango",
+      "firstPlain": "mango-1",
+      "firstConstrained": "mango-2",
+      "unfilteredHit": false,
+      "filteredHit": false,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "none",
+      "missing": "none"
+    },
+    {
+      "key": "kite",
+      "firstPlain": "kite-1",
+      "firstConstrained": "kite-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "choice",
+      "missing": "offer"
+    },
+    {
+      "key": "door",
+      "firstPlain": "door-1",
+      "firstConstrained": "door-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "none",
+      "missing": "none"
+    },
+    {
+      "key": "toast",
+      "firstPlain": "toast-1",
+      "firstConstrained": "toast-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "toast-2",
+      "missing": "offer"
+    },
+    {
+      "key": "guitar",
+      "firstPlain": "guitar-1",
+      "firstConstrained": "guitar-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "guitar-0",
+      "missing": "none"
+    },
+    {
+      "key": "kitchen",
+      "firstPlain": "kitchen-1",
+      "firstConstrained": "kitchen-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "kitchen-0",
+      "missing": "none"
+    },
+    {
+      "key": "umbrella",
+      "firstPlain": "umbrella-1",
+      "firstConstrained": "umbrella-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "umbrella-0",
+      "missing": "none"
+    },
+    {
+      "key": "light",
+      "firstPlain": "light-1",
+      "firstConstrained": "light-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "none",
+      "missing": "none"
+    },
+    {
+      "key": "plate",
+      "firstPlain": "plate-1",
+      "firstConstrained": "plate-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "none",
+      "missing": "none"
+    },
+    {
+      "key": "crown",
+      "firstPlain": "crown-1",
+      "firstConstrained": "crown-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "crown-0",
+      "missing": "none"
+    },
+    {
+      "key": "bowl",
+      "firstPlain": "bowl-1",
+      "firstConstrained": "bowl-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "choice",
+      "missing": "offer"
+    },
+    {
+      "key": "socks",
+      "firstPlain": "socks-1",
+      "firstConstrained": "socks-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "socks-2",
+      "missing": "offer"
+    },
+    {
+      "key": "jar",
+      "firstPlain": "jar-1",
+      "firstConstrained": "jar-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "none",
+      "missing": "none"
+    },
+    {
+      "key": "phone",
+      "firstPlain": "phone-1",
+      "firstConstrained": "phone-0",
+      "unfilteredHit": false,
+      "filteredHit": true,
+      "filteredSize": 2,
+      "remaining": 1,
+      "offer": "choice",
+      "missing": "offer"
+    }
+  ],
+  "firstPlain": 0,
+  "firstWithPhrase": 18,
+  "twoHits": 20,
+  "remainingDecoy": 20,
+  "safeOffers": 6,
+  "missingOffers": 5,
+  "party": {
+    "full": "offer",
+    "withoutWedding": "none",
+    "remaining": [
+      "bird"
+    ],
+    "astronauts": "none",
+    "ambiguous": "choice"
+  },
+  "passed": true,
+  "cleared": true,
+  "finished": "2026-12-30T10:17:12.811Z"
+}

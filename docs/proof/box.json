@@ -1,0 +1,53 @@
+{
+  "started": "2026-12-30T10:02:53.219Z",
+  "runs": [
+    {
+      "input": "created",
+      "inputRevision": 1,
+      "output": "created",
+      "outputRevision": 1,
+      "stableFile": "ee5753a48f1d",
+      "stableTranscript": "e0ea57cc3a5c",
+      "sameSourceName": "f90031f0ff70",
+      "description": "On the wedding cake, a green dinosaur in a red bow tie.",
+      "timing": "during",
+      "verified": true,
+      "previous": null,
+      "search": "offer",
+      "scriptContainsPrivateNote": false
+    },
+    {
+      "input": "revised",
+      "inputRevision": 2,
+      "output": "revised",
+      "outputRevision": 2,
+      "stableFile": "ee5753a48f1d",
+      "stableTranscript": "e0ea57cc3a5c",
+      "sameSourceName": "f90031f0ff70",
+      "description": "On the wedding cake, two little astronauts.",
+      "timing": "after",
+      "verified": true,
+      "previous": null,
+      "search": "none",
+      "scriptContainsPrivateNote": false
+    },
+    {
+      "input": "unchanged",
+      "inputRevision": 2,
+      "output": "unchanged",
+      "outputRevision": 2,
+      "stableFile": "ee5753a48f1d",
+      "stableTranscript": "e0ea57cc3a5c",
+      "sameSourceName": "f90031f0ff70",
+      "description": "On the wedding cake, two little astronauts.",
+      "timing": "after",
+      "verified": true,
+      "previous": null,
+      "search": "none",
+      "scriptContainsPrivateNote": false
+    }
+  ],
+  "outputs": 2,
+  "passed": true,
+  "finished": "2026-12-30T10:03:12.129Z"
+}

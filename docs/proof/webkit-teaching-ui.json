@@ -1,0 +1,17 @@
+{
+  "engine": "webkit",
+  "at": "2026-12-30T11:58:11.525Z",
+  "cases": [
+    "new-arrival",
+    "uncertain",
+    "confirmed",
+    "second-file",
+    "visual-album",
+    "confirm-forgetting",
+    "private-note",
+    "new-sources"
+  ],
+  "flags": [],
+  "external": [],
+  "passed": true
+}

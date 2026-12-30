@@ -1,0 +1,282 @@
+[
+  {
+    "film": "dino",
+    "case": "as filmed",
+    "expected": "dino",
+    "result": "dino",
+    "passing": true,
+    "votes": 10,
+    "bestScore": 0.8764,
+    "frames": 13
+  },
+  {
+    "film": "dino",
+    "case": "as filmed without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 8,
+    "bestScore": 0.8354,
+    "frames": 13
+  },
+  {
+    "film": "dino",
+    "case": "blurred",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.7238,
+    "frames": 13
+  },
+  {
+    "film": "dino",
+    "case": "mirrored",
+    "expected": "dino",
+    "result": "dino",
+    "passing": true,
+    "votes": 10,
+    "bestScore": 0.8723,
+    "frames": 13
+  },
+  {
+    "film": "dino",
+    "case": "mirrored without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 7,
+    "bestScore": 0.8359,
+    "frames": 13
+  },
+  {
+    "film": "dino",
+    "case": "dimmed",
+    "expected": "dino",
+    "result": "dino",
+    "passing": true,
+    "votes": 10,
+    "bestScore": 0.8615,
+    "frames": 13
+  },
+  {
+    "film": "dino",
+    "case": "dimmed without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 7,
+    "bestScore": 0.8304,
+    "frames": 13
+  },
+  {
+    "film": "cup",
+    "case": "as filmed",
+    "expected": "cup",
+    "result": "cup",
+    "passing": true,
+    "votes": 11,
+    "bestScore": 0.8536,
+    "frames": 13
+  },
+  {
+    "film": "cup",
+    "case": "as filmed without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.7012,
+    "frames": 13
+  },
+  {
+    "film": "cup",
+    "case": "blurred",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.747,
+    "frames": 13
+  },
+  {
+    "film": "cup",
+    "case": "mirrored",
+    "expected": "cup",
+    "result": "cup",
+    "passing": true,
+    "votes": 10,
+    "bestScore": 0.8518,
+    "frames": 13
+  },
+  {
+    "film": "cup",
+    "case": "mirrored without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.6919,
+    "frames": 13
+  },
+  {
+    "film": "cup",
+    "case": "dimmed",
+    "expected": "cup",
+    "result": "cup",
+    "passing": true,
+    "votes": 9,
+    "bestScore": 0.8481,
+    "frames": 13
+  },
+  {
+    "film": "cup",
+    "case": "dimmed without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.6882,
+    "frames": 13
+  },
+  {
+    "film": "bear",
+    "case": "as filmed",
+    "expected": "bear",
+    "result": "bear",
+    "passing": true,
+    "votes": 17,
+    "bestScore": 0.9173,
+    "frames": 20
+  },
+  {
+    "film": "bear",
+    "case": "as filmed without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.8132,
+    "frames": 20
+  },
+  {
+    "film": "bear",
+    "case": "blurred",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.7401,
+    "frames": 20
+  },
+  {
+    "film": "bear",
+    "case": "mirrored",
+    "expected": "bear",
+    "result": "bear",
+    "passing": true,
+    "votes": 17,
+    "bestScore": 0.9165,
+    "frames": 20
+  },
+  {
+    "film": "bear",
+    "case": "mirrored without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.8099,
+    "frames": 20
+  },
+  {
+    "film": "bear",
+    "case": "dimmed",
+    "expected": "bear",
+    "result": "bear",
+    "passing": true,
+    "votes": 17,
+    "bestScore": 0.9133,
+    "frames": 20
+  },
+  {
+    "film": "bear",
+    "case": "dimmed without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.8115,
+    "frames": 20
+  },
+  {
+    "film": "orbit",
+    "case": "as filmed",
+    "expected": "orbit",
+    "result": "orbit",
+    "passing": true,
+    "votes": 9,
+    "bestScore": 0.8972,
+    "frames": 13
+  },
+  {
+    "film": "orbit",
+    "case": "as filmed without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.7109,
+    "frames": 13
+  },
+  {
+    "film": "orbit",
+    "case": "blurred",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.7153,
+    "frames": 13
+  },
+  {
+    "film": "orbit",
+    "case": "mirrored",
+    "expected": "orbit",
+    "result": "orbit",
+    "passing": true,
+    "votes": 7,
+    "bestScore": 0.8752,
+    "frames": 13
+  },
+  {
+    "film": "orbit",
+    "case": "mirrored without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.7249,
+    "frames": 13
+  },
+  {
+    "film": "orbit",
+    "case": "dimmed",
+    "expected": "orbit",
+    "result": "orbit",
+    "passing": true,
+    "votes": 9,
+    "bestScore": 0.8991,
+    "frames": 13
+  },
+  {
+    "film": "orbit",
+    "case": "dimmed without label",
+    "expected": null,
+    "result": null,
+    "passing": true,
+    "votes": 0,
+    "bestScore": 0.7024,
+    "frames": 13
+  }
+]

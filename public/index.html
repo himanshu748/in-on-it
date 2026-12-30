@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#faf9f5" />
+    <meta
+      name="description"
+      content="Hear the details in family videos and find the stories behind them."
+    />
+    <title>In On It · Family moments</title>
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="first" hidden>
+      <header class="first-nav">
+        <div id="first-brand" class="brand" aria-label="In On It"></div>
+        <button id="skip-audio" class="text-button">
+          Open player <i data-icon="chevron-right"></i>
+        </button>
+      </header>
+      <main class="first-stage" aria-labelledby="first-title">
+        <div class="first-from">
+          <span class="sender-icon" aria-hidden="true">M</span><strong>Maya</strong
+          ><i class="dot"></i> Wedding day
+        </div>
+        <h1 id="first-title" tabindex="-1">What made them laugh?</h1>
+        <p id="first-context">
+          Maya’s dad is blind. Listen to the video she sent him, then hear the version his agent
+          prepared.
+        </p>
+        <div class="first-strip" aria-hidden="true">
+          <div id="first-wave"></div>
+          <div class="first-clock">
+            <span id="first-elapsed">0:00</span><span>Original audio</span
+            ><span id="first-duration">0:07</span>
+          </div>
+        </div>
+        <p id="first-caption" aria-hidden="true"></p>
+        <div class="first-actions">
+          <button id="hear-first" class="first-primary" data-icon="play">Hear original audio</button>
+          <button id="reveal-first" data-icon="audio-lines">Play with description</button>
+        </div>
+        <div class="first-fine">
+          <button
+            type="button"
+            id="first-read"
+            aria-expanded="false"
+            aria-controls="first-lines"
+            data-icon="file-text"
+          >
+            Read the original transcript
+          </button>
+          <button
+            type="button"
+            id="first-access"
+            aria-haspopup="dialog"
+            class="text-button"
+            data-icon="ear"
+          >
+            Listening settings
+          </button>
+          <div id="first-lines" hidden></div>
+        </div>
+        <audio id="first-sound" preload="none"></audio>
+      </main>
+      <div class="first-foot" role="contentinfo">
+        A fictional family story with original animation and synthetic voices
+      </div>
+    </div>
+    <a class="skip" href="#play">Skip to play</a>
+    <header class="mast">
+      <div class="shell header-inner">
+        <a href="#moments" id="home" class="brand" aria-label="In On It, family moments"
+          ><svg viewBox="0 0 48 44" class="logo" aria-hidden="true" fill="none">
+            <g stroke="currentColor" stroke-linecap="round" stroke-width="5.3">
+              <path d="M4 19v6M11 13v18M18 6v32M25 10v24M32 14v16M39 18v8" />
+            </g></svg
+          ><span>In On It</span></a
+        >
+        <nav aria-label="Main">
+          <button id="moments-link" aria-current="page" data-icon="film">Moments</button>
+          <button id="archive" data-icon="book-heart">Recordings</button>
+          <button id="activity" data-icon="audio-lines">My agent</button>
+        </nav>
+        <div class="tools">
+          <button
+            class="bare"
+            id="preferences"
+            data-icon="sliders-horizontal"
+            aria-label="Listening settings"
+            title="Listening settings"
+          ></button>
+          <button class="account" id="account" aria-label="Listener profile" aria-haspopup="dialog">
+            <span class="face" aria-hidden="true" id="face" data-initial="D"></span
+            ><span id="person">Dad</span><i data-icon="chevron-down"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="moments" class="shell">
+      <div id="boot" role="status">Opening your moments…</div>
+      <div id="content" hidden>
+        <div class="intro">
+          <div class="intro-text">
+            <div class="metadata">
+              <span class="sender-icon" aria-hidden="true" id="sender-icon">M</span
+              ><span id="sender"></span><i class="dot"></i><span id="sent"></span
+              ><span class="status-split" aria-hidden="true">/</span
+              ><button class="prepared" id="prepared" aria-haspopup="dialog"></button>
+            </div>
+            <h1 id="title" tabindex="-1">The wedding cake</h1>
+          </div>
+          <div class="heading-tools">
+            <div id="edition" class="mode" role="group" aria-label="Audio version">
+              <button id="described" aria-pressed="true" data-icon="audio-lines">Described</button>
+              <button id="raw" aria-pressed="false">Original</button>
+            </div>
+            <button
+              id="more"
+              class="bare edged"
+              data-icon="ellipsis"
+              aria-label="More options for this video"
+              aria-haspopup="dialog"
+              title="More options"
+            ></button>
+          </div>
+        </div>
+        <div class="experience">
+          <div class="theater">
+            <section class="player" aria-label="Video player" id="player">
+              <div class="frame" id="frame">
+                <video
+                  id="film"
+                  playsinline
+                  preload="metadata"
+                  aria-label="Family video"
+                  tabindex="-1"
+                ></video>
+                <button class="touch" aria-hidden="true" tabindex="-1" id="touch"></button>
+                <div id="on-screen" class="on-screen" hidden></div>
+                <div id="cue-pill" hidden></div>
+                <div id="loading" class="loading" hidden>Opening video…</div>
+              </div>
+              <div class="controls">
+                <button
+                  class="player-play"
+                  id="play"
+                  aria-label="Play video"
+                  title="Play or pause (Space)"
+                  data-icon="play"
+                ></button>
+                <button
+                  class="player-button back"
+                  id="back"
+                  aria-label="Back five seconds"
+                  title="Back five seconds"
+                  data-icon="rotate-ccw"
+                ></button>
+                <div class="progress">
+                  <div id="wave" aria-hidden="true"></div>
+                  <input
+                    type="range"
+                    min="0"
+                    max="1000"
+                    value="0"
+                    id="seek"
+                    aria-label="Video position"
+                  />
+                </div>
+                <time class="time"
+                  ><span id="now">0:00</span><span class="dim"> / </span
+                  ><span id="length">0:10</span></time
+                >
+                <button
+                  id="mute"
+                  class="player-button"
+                  data-icon="volume-2"
+                  aria-label="Mute video"
+                  aria-pressed="false"
+                  title="Mute"
+                ></button>
+                <button
+                  id="captions"
+                  class="player-button"
+                  data-icon="captions"
+                  aria-label="Captions"
+                  aria-pressed="false"
+                  title="Captions (C)"
+                ></button>
+                <button
+                  id="expand"
+                  class="player-button"
+                  aria-label="Full screen"
+                  data-icon="maximize"
+                  title="Full screen"
+                ></button>
+              </div>
+            </section>
+            <div class="below">
+              <div class="below-left">
+                <button class="text-button" id="timing" aria-haspopup="dialog" data-icon="clock-3">
+                  <span id="timing-label">Describe at the reveal</span><i data-icon="chevron-down"></i>
+                </button>
+                <button
+                  class="text-button"
+                  id="speed"
+                  aria-label="Playback speed"
+                  title="Change playback speed"
+                >
+                  1×
+                </button>
+              </div>
+              <button id="replay" class="text-button" data-icon="repeat-1">Replay description</button>
+            </div>
+          </div>
+          <aside class="companion" aria-label="Live transcript and personal agent">
+            <div class="conversation" id="conversation">
+              <div class="panel-title">
+                <h2 id="tab-title">Transcript</h2>
+                <button
+                  id="edit"
+                  class="bare compact"
+                  data-icon="pencil-line"
+                  aria-label="Review or edit description"
+                  title="Review description"
+                ></button>
+              </div>
+              <div class="cue-list" id="cues" aria-label="Play from a transcript line"></div>
+            </div>
+            <div id="qa" class="qa" hidden></div>
+            <div class="question" id="question">
+              <div class="question-header">
+                <h2>Ask about this moment</h2>
+                <button
+                  id="example"
+                  class="text-button compact"
+                  aria-label="Hear Dad ask this question"
+                  title="Hear Dad ask"
+                  data-icon="headphones"
+                >
+                  Hear Dad
+                </button>
+              </div>
+              <form id="ask" autocomplete="off">
+                <label class="sr-only" for="query">Question about this moment</label>
+                <input id="query" name="query" placeholder="Ask a question" maxlength="150" />
+                <button
+                  type="button"
+                  id="mic"
+                  class="bare"
+                  data-icon="mic"
+                  aria-label="Record a question"
+                  title="Record a question"
+                ></button>
+                <button
+                  type="submit"
+                  id="send"
+                  class="go"
+                  data-icon="arrow-up"
+                  aria-label="Ask your agent"
+                  title="Ask your agent"
+                ></button>
+              </form>
+              <div class="ask-hint" id="ask-hint" hidden></div>
+            </div>
+            <div id="guest-notice" class="question" hidden>
+              <h2>Watching as Guest</h2>
+              <p>Enjoy the video and its description. Personal recordings stay private.</p>
+            </div>
+          </aside>
+        </div>
+        <section class="more" aria-labelledby="more-title">
+          <div class="more-heading">
+            <h2 id="more-title">More moments</h2>
+            <button id="add" class="text-button" data-icon="plus">Add video</button>
+          </div>
+          <div class="family" id="family"></div>
+        </section>
+      </div>
+    </main>
+    <footer class="shell">
+      <span id="disclosure">Fictional family · Original animation and synthetic voices</span
+      ><button id="keys" class="text-button">Keyboard shortcuts</button>
+    </footer>
+    <dialog id="dialog" aria-labelledby="dialog-title">
+      <div class="modal-header">
+        <h2 id="dialog-title">Settings</h2>
+        <button class="bare" id="dismiss" aria-label="Close dialog" data-icon="x"></button>
+      </div>
+      <div id="modal" class="modal"></div>
+    </dialog>
+    <div role="status" aria-live="polite" aria-atomic="true" id="notice" class="notice"></div>
+    <div role="status" aria-live="polite" aria-atomic="true" id="announce" class="sr-only"></div>
+    <audio id="voice" preload="none"></audio>
+    <noscript
+      ><p>
+        Enable JavaScript to use the accessible player. Described films and transcripts are also
+        included with the project.
+      </p></noscript
+    >
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

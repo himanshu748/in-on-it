@@ -1,0 +1,44 @@
+{
+  "started": "2026-12-30T11:14:48.587Z",
+  "examples": "Two new four-second portrait videos, same set, different camera paths. No audio track.",
+  "unknown": {
+    "status": "review",
+    "suggestion": "A yellow duck sitting on a blue chair.",
+    "spoken": false,
+    "frames": 8,
+    "previewOnRequest": true
+  },
+  "correction": {
+    "originalIntact": true,
+    "confirmed": true,
+    "narration": "System voice",
+    "edit": "extended",
+    "seconds": 6.875
+  },
+  "second": {
+    "differentFile": true,
+    "rememberedTiming": "after",
+    "recognized": true,
+    "confirmedAgain": false,
+    "matchingFrames": 6,
+    "sampled": 8,
+    "transcript": [
+      {
+        "start": 4,
+        "end": 6.875,
+        "kind": "description",
+        "text": "A yellow rubber duck sits in a blue armchair."
+      }
+    ]
+  },
+  "guestSeesUpload": false,
+  "afterForgetting": "review",
+  "customAudio": {
+    "fixture": "Reimport of a synthetic note after disabling the default copy",
+    "search": "offer",
+    "guest": 404,
+    "removed": 404
+  },
+  "passed": true,
+  "finished": "2026-12-30T11:15:09.180Z"
+}
