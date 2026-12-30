@@ -1,0 +1,41 @@
+{
+  "id": "orbit",
+  "description": "On the wedding cake, two little astronauts.",
+  "proof": {
+    "platform": "Fly Sprite",
+    "read": "Box",
+    "detected": 9,
+    "samples": 13,
+    "photo": "Pinecone + CLIP",
+    "recognition": "Nova-3",
+    "reviewed": true,
+    "score": 0.8828,
+    "gap": 0.1845,
+    "photoScore": 0.8828,
+    "first": 2.25,
+    "narration": "Aura-2",
+    "ms": 13896,
+    "completed": "2026-12-30T09:44:06.083Z"
+  },
+  "source": "54f4c1586fec21127645b3f017568326079794b372d2f4235d8f39d988526b68",
+  "search": {
+    "via": "Pinecone",
+    "ranking": [
+      {
+        "id": "bird",
+        "score": 0.80961
+      },
+      {
+        "id": "promise",
+        "score": 0.80279
+      }
+    ]
+  },
+  "decision": "none",
+  "box": {
+    "verified": true,
+    "change": "created",
+    "revision": 1
+  },
+  "render": "bddc9a79dca716f3ead879365964778060999e9bc1bcd9768f75adb4ee584472"
+}
