@@ -1,0 +1,41 @@
+{
+  "id": "dino",
+  "description": "On the wedding cake, a green dinosaur in a red bow tie.",
+  "proof": {
+    "platform": "Fly Sprite",
+    "read": "Box",
+    "detected": 10,
+    "samples": 13,
+    "photo": "Pinecone + CLIP",
+    "recognition": "Nova-3",
+    "reviewed": true,
+    "score": 0.87,
+    "gap": 0.0293,
+    "photoScore": 0.87,
+    "first": 1.75,
+    "narration": "Aura-2",
+    "ms": 18835,
+    "completed": "2026-12-30T09:43:42.926Z"
+  },
+  "source": "6c1f916bec87481729fa0f00cad3456f023a7a2250fc03abc229dee4d8c55575",
+  "search": {
+    "via": "Pinecone",
+    "ranking": [
+      {
+        "id": "promise",
+        "score": 0.82987
+      },
+      {
+        "id": "bird",
+        "score": 0.81279
+      }
+    ]
+  },
+  "decision": "offer",
+  "box": {
+    "verified": true,
+    "change": "created",
+    "revision": 1
+  },
+  "render": "417cd38ed0aabc1b472dee32cb6659b859f157314e6cc0e01c9e79400b3f0335"
+}
