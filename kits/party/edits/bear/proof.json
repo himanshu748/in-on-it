@@ -1,0 +1,28 @@
+{
+  "id": "bear",
+  "description": "A brown teddy bear sits on a chair.",
+  "proof": {
+    "platform": "Fly Sprite",
+    "read": "Box",
+    "detected": 17,
+    "samples": 20,
+    "photo": "Pinecone + CLIP",
+    "recognition": "Nova-3",
+    "reviewed": true,
+    "score": 0.8978,
+    "gap": 0.1001,
+    "photoScore": 0.8978,
+    "first": 1.75,
+    "narration": "Aura-2 · cache",
+    "ms": 13621,
+    "completed": "2026-12-30T10:30:10.789Z"
+  },
+  "source": "abe91763c749620a7d7b0ba7f564cfa1674c68497a63922eecffad50e0388f1e",
+  "decision": "none",
+  "box": {
+    "verified": true,
+    "change": "revised",
+    "revision": 2
+  },
+  "render": "1c9a72ba95fc6d9c721cd2d1ee8c8def9a09652cd899b09d1cd1d032cc774892"
+}
