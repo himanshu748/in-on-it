@@ -1,5 +1,7 @@
 # In On It
 
+**[Listen first](https://himanshu748.github.io/in-on-it/)** · [Watch the 90-second film](https://himanshu748.github.io/in-on-it/film/) · [Read the transcript](https://himanshu748.github.io/in-on-it/film/in-on-it.txt) · [Evidence and limits](docs/Proof.md)
+
 **Everyone laughs. What did Dad miss?**
 
 Maya sends a video from her wedding. “Hey Dad, look who made it to the wedding!” A roomful of people laugh. Dad is blind. He can hear every word.
